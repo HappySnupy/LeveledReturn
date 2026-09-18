@@ -1,0 +1,4 @@
+displayName = TerraStory
+author = HappySnupy
+version = 0.1
+weakReferences = CalamityMod

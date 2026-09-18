@@ -1,0 +1,339 @@
+Items: {
+	ExperienceCrystal: {
+		DisplayName: 경험의 수정
+		Tooltip: 현재 레벨에 필요한 경험치의 5%를 획득합니다
+	}
+	ExperienceFruit: {
+		DisplayName: 경험의 열매
+		Tooltip: 현재 레벨에 필요한 경험치의 5%를 획득합니다
+	}
+	DeveloperLevelUpItem: {
+		DisplayName: 개발자용 레벨 상승
+		Tooltip: "개발자 아이템: 레벨을 1 올립니다"
+	}
+	DeveloperClassResetItem: {
+		DisplayName: 개발자용 직업 초기화
+		Tooltip: "개발자 아이템: 모든 전직을 초기화합니다"
+	}
+	DeveloperSecondaryClassResetItem: {
+		DisplayName: 개발자용 2차 전직 초기화
+		Tooltip: "개발자 아이템: 2차 전직과 스킬 구성을 초기화합니다"
+	}
+	DeveloperLevelResetItem: {
+		DisplayName: 개발자용 레벨 초기화
+		Tooltip: "개발자 아이템: 레벨, 경험치, 능력치를 초기화합니다"
+	}
+}
+
+Keybinds: {
+	"Toggle Stats.DisplayName": 능력치 창 열기
+	"Use Active Skill.DisplayName": 액티브 스킬 사용
+}
+
+Configs.LeveledClientConfig: {
+	DisplayName: Leveled 클라이언트 설정
+	LifeBarX.Label: 체력 바 X
+	LifeBarY.Label: 체력 바 Y
+	ManaBarX.Label: 마나 바 X
+	ManaBarY.Label: 마나 바 Y
+	ExperienceBarX.Label: 경험치 바 X
+	ExperienceBarY.Label: 경험치 바 Y
+}
+
+Projectiles.ShootingStarMeteorProjectile.DisplayName: 슈팅 스타 유성
+
+UI: {
+	Common: {
+		Cooldown: " ({0:0.0}초)"
+		LevelShort: "레벨 {0}"
+		None: 없음
+		Confirm: 확인
+		Cancel: 취소
+		Apply: 적용
+		Reset: 초기화
+		On: "[사용]"
+		Off: "[미사용]"
+		Equipped: "[장착됨]"
+		Equip: "[장착]"
+		Level: "레벨 {0}"
+		Points: "포인트: {0}"
+	}
+	Tabs: {
+		Attributes: 능력치
+		Skills: 스킬
+	}
+	Messages: {
+		AdvanceTo: "{0}(으)로 전직"
+		AdvanceConfirm: "{0}(으)로 전직하시겠습니까?"
+		RequiresLevel: "레벨 {0} 필요"
+		NoPendingPoint: 취소할 대기 포인트가 없습니다
+		NoStatPoints: 사용할 능력치 포인트가 없습니다
+		ClassResetItem: 전직 초기화 아이템이 필요합니다
+		CancelAdvancement: 전직 선택 취소
+		DisabledItem: Leveled Return에서는 사용할 수 없습니다
+	}
+	Resource: {
+		BloodCasting: "혈마법 | 추가 체력 {0} | 회복 대기 {1:0.#}"
+		HealthShield: "체력 {0}/{1} | 보호막 {2}/{3}"
+		Arcane: "비전 피해 +{0}"
+		DrainReady: 흡혈 준비됨
+		DrainCooldown: "흡혈 {0:0.0}초"
+		BloodRage: "피의 분노 {0}%"
+		ShieldValue: "보호막 {0}"
+		ShieldReady: 보호막 준비됨
+		ShieldCooldown: "보호막 {0:0.0}초"
+	}
+	Skills: {
+		PassiveSlots: "패시브 스킬 ({0}/{1})"
+		NoPassive: 해금된 패시브 스킬이 없습니다
+		BaseAbility: 기본 능력
+		ActiveSlot: 액티브 스킬 (1칸)
+		NoActive: 해금된 액티브 스킬이 없습니다
+		HitsRemaining: " (남은 타격 {0}회)"
+	}
+	Stats: {
+		Vitality: {
+			Name: 활력
+			Description: "최대 체력 +5, 5포인트마다 최대 체력 +5%"
+		}
+		Power: {
+			Name: 힘
+			Description: "모든 피해 +2%, 5포인트마다 모든 피해 +4%"
+			Warrior: "근접 피해 +2%, 5포인트마다 근접 피해 +4%"
+			Sorcerer: "마법 피해 +2%, 5포인트마다 마법 피해 +4%"
+			Ranger: "원거리 피해 +2%, 5포인트마다 원거리 피해 +4%"
+			Summoner: "소환 피해 +2%, 5포인트마다 소환 피해 +4%"
+			Rogue: "도적 피해 +2%, 5포인트마다 도적 피해 +4%"
+		}
+		Guard: {
+			Name: 수호
+			Description: "방어력 +1, 5포인트마다 방어력 +5"
+		}
+		Focus: {
+			Name: 집중
+			Description: "치명타 확률 +0.5%, 최대 마나 +2, 5포인트마다 최대 마나 +3%, 치명타 피해 +2%"
+			Warrior: "근접 치명타 확률 +0.5%, 최대 마나 +2, 5포인트마다 최대 마나 +3%, 근접 치명타 피해 +2%"
+			Ranger: "원거리 치명타 확률 +0.5%, 최대 마나 +2, 5포인트마다 최대 마나 +3%, 원거리 치명타 피해 +2%"
+			Summoner: "소환 치명타 확률 +0.5%, 최대 마나 +2, 5포인트마다 최대 마나 +3%, 소환 치명타 피해 +2%"
+			Rogue: "도적 치명타 확률 +0.5%, 최대 마나 +2, 5포인트마다 최대 마나 +3%, 도적 치명타 피해 +2%"
+		}
+		Agility: {
+			Name: 민첩
+			Description: "이동 속도 +0.5%, 공격 속도 +0.5%, 5포인트마다 모두 +2%"
+			Warrior: "이동 속도 +0.5%, 근접 공격 속도 +0.5%, 5포인트마다 모두 +2%"
+			Ranger: "이동 속도 +0.5%, 원거리 공격 속도 +0.5%, 5포인트마다 모두 +2%"
+			Summoner: "이동 속도 +0.5%, 소환 근접 속도 +0.5%, 5포인트마다 모두 +2%"
+			Rogue: "이동 속도 +0.5%, 도적 공격 속도 +0.5%, 5포인트마다 모두 +2%"
+		}
+	}
+	Classes: {
+		Primary: {
+			Current: "1차 직업: {0}"
+			Choose: 1차 직업 선택
+			UnlocksAt: "1차 전직은 레벨 {0}에 해금됩니다"
+			Warrior: {
+				Name: 전사
+				Bonus0: "직업 보너스: 최대 체력 +20%, 10초마다 근접 흡혈"
+				Bonus1: "입힌 피해의 10%를 회복하며 최대 체력의 10%까지 회복"
+			}
+			Sorcerer: {
+				Name: 마법사
+				Bonus0: "직업 보너스: 최대 마나 +20%"
+				Bonus1: "잃은 마나에 비례해 마법 피해 증가, 최대 +10%"
+			}
+			Ranger: {
+				Name: 레인저
+				Bonus0: "직업 보너스: 원거리 피해 +10%, 이동 속도 +5%, 원거리 속도 +5%"
+				Bonus1: "힘, 치명타, 치명타 피해, 공격 속도가 원거리에만 적용"
+			}
+			Summoner: {
+				Name: 소환사
+				Bonus0: "직업 보너스: 미니언 슬롯 +{0}, 이동 속도 +10%"
+				Bonus1: "힘, 치명타, 치명타 피해, 소환 근접 속도가 소환에만 적용"
+			}
+			Rogue: {
+				Name: 도적
+				Bonus0: "직업 보너스: 도적 치명타 피해 +20%"
+				Bonus1: "힘, 치명타, 치명타 피해, 공격 속도가 도적에만 적용"
+			}
+		}
+		Secondary: {
+			Current: "2차 직업: {0}"
+			NoneRegistered: 선택할 수 있는 2차 직업이 없습니다
+			Choose: 2차 직업 선택
+			UnlocksAt: "2차 전직은 레벨 {0}에 해금됩니다"
+			Guardian: {
+				Name: 가디언
+				Summary: 방패로 피해를 흡수하며 버티는 탱커.
+				Bonus: "최대 체력 +50%, 방어력 +25%, 피해량 -25%"
+			}
+			Berserker: {
+				Name: 버서커
+				Summary: 체력을 소모해 근접 화력과 흡혈을 강화하는 전사.
+				Bonus: "최대 체력 +25%, 받는 피해 +20%\n근접 피해 +15%, 근접 속도 +15%\n트루 밀리 타격으로 피의 분노 누적, 최대 피해 +25%, 공격 속도 +20%, 이동 속도 +50%"
+			}
+			Archmage: {
+				Name: 아크메이지
+				Summary: 낮은 체력 대신 높은 마나와 마법 화력을 얻는 마법사.
+				Bonus: "최대 체력 -50%, 최대 마나 +20%\n최대 마나 25마다 마법 피해 +1%, 마나 보호막 사용"
+			}
+			BloodMage: {
+				Name: 블러드 메이지
+				Summary: 마나 대신 체력으로 마법을 사용하고 공격으로 회복하는 마법사.
+				Bonus: "최대 마나가 최대 체력으로 전환, 마법 피해 x0.9, 받는 피해 x1.5\n마법이 마나 대신 1.2배 체력을 소모, 마나 재생의 3%를 체력 재생으로 전환\n기본 흡혈: 마법 피해의 1.5%를 3초에 걸쳐 회복"
+			}
+			ShootingStar: {
+				Name: 슈팅 스타
+				Summary: 빠른 사격과 유성 공격에 특화된 기동 사수.
+				Bonus: "원거리 피해 -10%, 원거리 속도 +30%, 이동 속도 +10%\n초과 치명타 확률로 원거리 속도 최대 +15%\n5회 타격마다 유성 호출"
+			}
+			Marksman: {
+				Name: 마크스맨
+				Summary: 원거리 피해와 표식 폭발에 특화된 명사수.
+				Bonus: "원거리 치명타 확률 +10%, 치명타 피해 +20%\n100% 초과 치명타 확률이 치명타 피해로 전환, 거리에 따라 피해 증가\n표식 5중첩 시 누적 피해의 20%로 폭발"
+			}
+			SwarmLord: {
+				Name: 스웜 로드
+				Summary: 소환수 수와 범위 피해를 강화하는 소환사.
+				Bonus: "미니언 슬롯 +2, 소환 피해 -15%, 이동 속도 +10%\n사용 중인 슬롯마다 피해 +2%, 최대 +24%"
+			}
+			Punisher: {
+				Name: 퍼니셔
+				Summary: 채찍으로 적을 지정해 소환수의 공격을 집중하는 소환사.
+				Bonus: "소환 피해 +10%, 채찍 피해 +15%\n채찍 속도 +20%, 사거리 +15%, 표식 대상 피해 +15%"
+			}
+			Wraith: {
+				Name: 레이스
+				Summary: 마나를 소모해 도적 공격을 강화하는 도적.
+				Bonus: "최대 체력 -30%, 이동 속도 +20%, 투사체 속도 +15%, 최대 마나 +10%"
+			}
+			Venomancer: {
+				Name: 베노맨서
+				Summary: 독을 중첩한 뒤 한꺼번에 폭발시키는 도적.
+				Bonus: "직접 도적 피해 -20%, 은신 재생 +15%\n타격 시 피해의 20%를 5초 동안 주는 독 부여, 최대 5중첩"
+			}
+		}
+	}
+	BonusLabels: {
+		Current: 현재 보너스
+		Life: +체력
+		Defense: +방어력
+		Mana: +마나
+		Move: +이동
+		Damage: {
+			None: +피해
+			Warrior: +근접 피해
+			Sorcerer: +마법 피해
+			Ranger: +원거리 피해
+			Summoner: +소환 피해
+			Rogue: +도적 피해
+		}
+		Crit: {
+			None: +치명타
+			Warrior: +근접 치명타
+			Sorcerer: +치명타
+			Ranger: +원거리 치명타
+			Summoner: +소환 치명타
+			Rogue: +도적 치명타
+		}
+		CritDamage: {
+			None: +치명타 피해
+			Warrior: +근접 치명타 피해
+			Sorcerer: +치명타 피해
+			Ranger: +원거리 치명타 피해
+			Summoner: +소환 치명타 피해
+			Rogue: +도적 치명타 피해
+		}
+		AttackSpeed: {
+			None: +공격 속도
+			Warrior: +근접 속도
+			Sorcerer: +공격 속도
+			Ranger: +원거리 속도
+			Summoner: +채찍 속도
+			Rogue: +도적 속도
+		}
+	}
+}
+
+Skills: {
+	GuardianBase: {
+		DisplayName: 가디언 기본 능력
+		Description: "최대 체력 +50%, 방어력 +25%, 입히는 피해 -25%"
+	}
+	GuardianShield: {
+		DisplayName: 가디언 보호막
+		Description: "방어력의 500%만큼 보호막을 얻습니다. 30초 지속, 재사용 대기시간 45초. 보호막 유지 중 받는 피해가 20% 감소하고 방어력 기반 체력 재생을 얻습니다."
+	}
+	BerserkerBase: {
+		DisplayName: 버서커 기본 능력
+		Description: "최대 체력 +25%, 근접 피해 +15%, 근접 속도 +15%, 받는 피해 +20%. 트루 밀리 타격으로 피의 분노를 쌓아 근접 피해, 공격 속도, 이동 속도를 최대 50%까지 강화합니다. 가까운 적에게 추가 피해와 흡혈을 얻습니다."
+	}
+	BloodPact: {
+		DisplayName: 피의 계약
+		Description: "현재 체력의 절반을 소모해 10초 동안 근접 피해, 근접 속도, 흡혈을 강화합니다. 재사용 대기시간 30초."
+	}
+	ArchmageBase: {
+		DisplayName: 아크메이지 기본 능력
+		Description: "최대 체력 -50%, 최대 마나 +20%. 최대 마나 25마다 마법 피해가 1% 증가하며 마나 보호막으로 피해를 흡수합니다."
+	}
+	ManaShieldRecharge: {
+		DisplayName: 마나 보호막 충전
+		Description: "마나를 같은 양의 마나 보호막으로 전환합니다. 재사용 대기시간 10초."
+	}
+	BloodStasis: {
+		DisplayName: 블러드 스테이시스
+		Description: "3초 동안 무적이 되지만 아무 행동도 할 수 없습니다. 체력 재생은 계속됩니다. 재사용 대기시간 60초."
+	}
+	BloodMageBase: {
+		DisplayName: 블러드 메이지 기본 능력
+		Description: "최대 마나가 최대 체력으로 전환됩니다. 마법 피해 -10%, 받는 피해 +50%. 마법이 체력을 소모하고 마나 재생이 체력 재생으로 전환되며 마법 피해로 체력을 회복합니다."
+	}
+	ShootingStarBase: {
+		DisplayName: 슈팅 스타 기본 능력
+		Description: "원거리 피해 -10%, 원거리 속도 +30%, 이동 속도 +10%. 초과 원거리 치명타 확률로 속도가 증가합니다. 직접 원거리 타격을 누적하면 유성을 호출합니다."
+	}
+	StarDash: {
+		DisplayName: 스타 대시
+		Description: "짧은 거리를 빠르게 돌진합니다. 직접 원거리 타격으로 재사용 대기시간이 감소합니다."
+	}
+	MarksmanBase: {
+		DisplayName: 마크스맨 기본 능력
+		Description: "원거리 치명타 확률 +10%, 원거리 치명타 피해 +20%. 초과 치명타 확률과 거리에 따라 피해가 증가합니다. 직접 원거리 타격으로 표식을 쌓아 폭발시킵니다."
+	}
+	Evade: {
+		DisplayName: 회피
+		Description: "2초 동안 공격을 회피합니다. 회피 성공 시 5초 동안 원거리 피해 +10%. 재사용 대기시간 30초."
+	}
+	SwarmLordBase: {
+		DisplayName: 스웜 로드 기본 능력
+		Description: "미니언 슬롯 +2, 소환 피해 -15%, 이동 속도 +10%. 사용 중인 미니언 슬롯에 따라 소환 피해가 증가합니다."
+	}
+	HiveMind: {
+		DisplayName: 하이브 마인드
+		Description: "8초 동안 소환 피해 +20%, 미니언 타격이 20% 범위 피해를 줍니다. 재사용 대기시간 30초."
+	}
+	PunisherBase: {
+		DisplayName: 퍼니셔 기본 능력
+		Description: "소환 피해 +10%, 채찍 피해 +15%, 채찍 속도 +20%, 채찍 사거리 +15%. 채찍 표식 대상에게 미니언이 추가 피해를 줍니다."
+	}
+	Punishment: {
+		DisplayName: 처단
+		Description: "조준하거나 마지막으로 표식한 적에게 소환수의 공격을 집중해 추가 피해와 치명타 확률을 얻습니다. 대상 사망 시 가까운 적에게 이전됩니다."
+	}
+	WraithBase: {
+		DisplayName: 레이스 기본 능력
+		Description: "최대 체력 -30%, 이동 속도 +20%, 도적 투사체 속도 +15%, 최대 마나 +10%."
+	}
+	ManaInfusion: {
+		DisplayName: 마나 주입
+		Description: "15초 동안 다음 도적 공격 5회를 강화합니다. 공격마다 현재 마나의 20%를 소모하고, 소모한 마나에 따라 피해가 증가하며 피해량의 최대 10%를 흡혈합니다. 재사용 대기시간 45초."
+	}
+	VenomancerBase: {
+		DisplayName: 베노맨서 기본 능력
+		Description: "직접 도적 피해 -20%, 은신 재생 +15%. 도적 타격이 중첩되는 독을 부여하며, 적 사망 시 남은 독의 절반이 가까운 적에게 이전됩니다."
+	}
+	VenomPulse: {
+		DisplayName: 베놈 펄스
+		Description: "확장하는 파동을 방출해 닿은 적의 남은 독을 소모하고 즉시 피해를 줍니다. 재사용 대기시간 30초."
+	}
+}

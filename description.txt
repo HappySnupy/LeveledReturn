@@ -1,0 +1,1 @@
+Adds an RPG-style progression system with experience, levels, stat points, classes, subclasses, and active skills.

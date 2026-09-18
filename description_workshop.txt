@@ -1,0 +1,27 @@
+[h1]TerraStory[/h1]
+
+TerraStory adds RPG-style character progression to Terraria.
+
+Defeat enemies to earn experience, level up, spend stat points, choose a class, and unlock specialized subclasses with unique passive effects and active skills.
+
+[h2]Features[/h2]
+[list]
+[*]Experience and leveling system
+[*]Stat points for health, damage, defense, crit, mana, speed, and attack speed
+[*]Class selection with distinct combat roles
+[*]Subclass progression with unique mechanics and active skills
+[*]HUD panels for stats, resources, cooldowns, and class effects
+[*]Experience items and developer testing items
+[/list]
+
+[h2]Classes[/h2]
+[list]
+[*]Guardian and Berserker for melee-focused builds
+[*]Archmage and Blood Mage for magic-focused builds
+[*]Shooting Star and Marksman for ranged-focused builds
+[*]Swarm Lord and Punisher for summoner-focused builds
+[*]Wraith and Venomancer for rogue-focused builds
+[/list]
+
+[h2]Notes[/h2]
+This mod is still in early development, so balance and content may change between updates.

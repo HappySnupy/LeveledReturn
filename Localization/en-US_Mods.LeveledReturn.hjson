@@ -1,0 +1,459 @@
+Items: {
+	ExperienceCrystal: {
+		DisplayName: Experience Crystal
+		Tooltip: Grants 5% of the experience required for your current level
+	}
+
+	ExperienceFruit: {
+		DisplayName: Experience Fruit
+		Tooltip: Grants 5% of the experience required for your current level
+	}
+
+	DeveloperLevelUpItem: {
+		DisplayName: Developer Level Up
+		Tooltip: Developer item: increases your level by 1
+	}
+
+	DeveloperClassResetItem: {
+		DisplayName: Developer Class Reset
+		Tooltip: Developer item: resets your class advancement
+	}
+
+	DeveloperSecondaryClassResetItem: {
+		DisplayName: Developer 2nd Class Reset
+		Tooltip: Developer item: resets only your 2nd class and skill loadout
+	}
+
+	DeveloperLevelResetItem: {
+		DisplayName: Developer Level Reset
+		Tooltip: Developer item: resets your level, experience, and stats
+	}
+}
+
+Keybinds: {
+	"Toggle Stats.DisplayName": Toggle Stats
+	"Use Active Skill.DisplayName": Use Active Skill
+}
+
+Configs: {
+	LeveledClientConfig: {
+		DisplayName: Leveled Client Config
+
+		LifeBarX: {
+			Label: Life Bar X
+			Tooltip: ""
+		}
+
+		LifeBarY: {
+			Label: Life Bar Y
+			Tooltip: ""
+		}
+
+		ManaBarX: {
+			Label: Mana Bar X
+			Tooltip: ""
+		}
+
+		ManaBarY: {
+			Label: Mana Bar Y
+			Tooltip: ""
+		}
+
+		ExperienceBarX: {
+			Label: Experience Bar X
+			Tooltip: ""
+		}
+
+		ExperienceBarY: {
+			Label: Experience Bar Y
+			Tooltip: ""
+		}
+	}
+}
+
+Projectiles: {
+	ShootingStarMeteorProjectile.DisplayName: Shooting Star Meteor
+	VenomPulseProjectile.DisplayName: Venom Pulse Projectile
+}
+
+UI: {
+	Common: {
+		Cooldown: " ({0:0.0}s)"
+		LevelShort: Lv. {0}
+		None: None
+		Confirm: Confirm
+		Cancel: Cancel
+		Apply: Apply
+		Reset: Reset
+		On: "[ON]"
+		Off: "[OFF]"
+		Equipped: "[EQUIPPED]"
+		Equip: "[EQUIP]"
+		Level: Level {0}
+		Points: Points: {0}
+	}
+
+	Tabs: {
+		Attributes: Attributes
+		Skills: Skills
+	}
+
+	Messages: {
+		AdvanceTo: Advance to {0}
+		AdvanceConfirm: Advance to {0}?
+		RequiresLevel: Requires Lv. {0}
+		NoPendingPoint: No pending point to remove
+		NoStatPoints: No stat points available
+		ClassResetItem: Class reset requires a reset item
+		CancelAdvancement: Cancel class advancement
+		DisabledItem: Cannot be used in Leveled Return
+	}
+
+	Resource: {
+		BloodCasting: Blood Casting | +{0} Life | Drain {1:0.#}
+		HealthShield: HP {0}/{1} | Shield {2}/{3}
+		Arcane: Arcane +{0}
+		DrainReady: Drain Ready
+		DrainCooldown: Drain {0:0.0}s
+		BloodRage: Blood Rage {0}%
+		ShieldValue: Shield {0}
+		ShieldReady: Shield Ready
+		ShieldCooldown: Shield {0:0.0}s
+	}
+
+	Skills: {
+		PassiveSlots: Passive skills ({0}/{1})
+		NoPassive: No passive skills unlocked
+		BaseAbility: Base ability
+		ActiveSlot: Active skill (1 slot)
+		NoActive: No active skills unlocked
+		HitsRemaining: " ({0} hits)"
+	}
+
+	Stats: {
+		Vitality: {
+			Name: Vitality
+			Description: Max life +5, every 5 points: max life +5%
+		}
+
+		Power: {
+			Name: Power
+			Description: All damage +2%, every 5 points: all damage +4%
+			Warrior: Melee damage +2%, every 5 points: melee damage +4%
+			Sorcerer: Magic damage +2%, every 5 points: magic damage +4%
+			Ranger: Ranged damage +2%, every 5 points: ranged damage +4%
+			Summoner: Summon damage +2%, every 5 points: summon damage +4%
+			Rogue: Rogue damage +2%, every 5 points: rogue damage +4%
+		}
+
+		Guard: {
+			Name: Guard
+			Description: Defense +1, every 5 points: defense +5
+		}
+
+		Focus: {
+			Name: Focus
+			Description: Crit chance +0.5%, max mana +2, every 5 points: max mana +3%, crit damage +2%
+			Warrior: Melee crit chance +0.5%, max mana +2, every 5 points: max mana +3%, melee crit damage +2%
+			Ranger: Ranged crit chance +0.5%, max mana +2, every 5 points: max mana +3%, ranged crit damage +2%
+			Summoner: Summon crit chance +0.5%, max mana +2, every 5 points: max mana +3%, summon crit damage +2%
+			Rogue: Rogue crit chance +0.5%, max mana +2, every 5 points: max mana +3%, rogue crit damage +2%
+		}
+
+		Agility: {
+			Name: Agility
+			Description: Move speed +0.5%, attack speed +0.5%, every 5 points: both +2%
+			Warrior: Move speed +0.5%, melee attack speed +0.5%, every 5 points: both +2%
+			Ranger: Move speed +0.5%, ranged attack speed +0.5%, every 5 points: both +2%
+			Summoner: Move speed +0.5%, summon melee speed +0.5%, every 5 points: both +2%
+			Rogue: Move speed +0.5%, rogue attack speed +0.5%, every 5 points: both +2%
+		}
+	}
+
+	Classes: {
+		Primary: {
+			Current: Class: {0}
+			Choose: Choose 1st class
+			UnlocksAt: 1st class unlocks at Lv. {0}
+
+			Warrior: {
+				Name: Warrior
+				Bonus0: Class bonus: max life +20%, melee drain every 10s
+				Bonus1: Drain heals 10% of damage dealt, capped at 10% max life
+			}
+
+			Sorcerer: {
+				Name: Sorcerer
+				Bonus0: Class bonus: max mana +20%
+				Bonus1: Missing mana grants magic damage, up to +10%
+			}
+
+			Ranger: {
+				Name: Ranger
+				Bonus0: Class bonus: ranged damage +10%, move speed +5%, ranged speed +5%
+				Bonus1: Power, crit, crit damage, and attack speed affect ranged only
+			}
+
+			Summoner: {
+				Name: Summoner
+				Bonus0: Class bonus: minion slots +{0}, move speed +10%
+				Bonus1: Power, crit, crit damage, and summon melee speed affect summon only
+			}
+
+			Rogue: {
+				Name: Rogue
+				Bonus0: Class bonus: rogue crit damage +20%
+				Bonus1: Power, crit, crit damage, and attack speed affect rogue only
+			}
+		}
+
+		Secondary: {
+			Current: 2nd class: {0}
+			NoneRegistered: No 2nd classes registered for this class
+			Choose: Choose 2nd class
+			UnlocksAt: 2nd class unlocks at Lv. {0}
+
+			Guardian: {
+				Name: Guardian
+				Summary: A tank that absorbs damage with a protective shield.
+				Bonus: Max life +50%, defense +25%, damage -25%
+			}
+
+			Berserker: {
+				Name: Berserker
+				Summary: A warrior who spends life to empower melee damage and lifesteal.
+				Bonus:
+					'''
+					Max life +25%, damage taken +20%
+					Melee damage +15%, speed +15%; true melee hits build Blood Rage
+					Blood Rage grants up to +25% damage, +20% attack speed, and +50% movement speed
+					'''
+			}
+
+			Archmage: {
+				Name: Archmage
+				Summary: A mage who trades health for greater mana and magic power.
+				Bonus:
+					'''
+					Max life -50%, max mana +20%
+					+1% magic damage per 25 max mana, mana shield
+					'''
+			}
+
+			BloodMage: {
+				Name: Blood Mage
+				Summary: A mage who casts with life and heals through damage.
+				Bonus:
+					'''
+					Max mana becomes max life, magic damage x0.9, damage taken x1.5
+					Magic costs 1.2x life, 3% mana regen to life regen
+					Base drain: heal 1.5% magic damage over 3 seconds
+					'''
+			}
+
+			ShootingStar: {
+				Name: Shooting Star
+				Summary: A mobile gunner specialized in rapid fire and meteor attacks.
+				Bonus:
+					'''
+					Ranged damage -10%, speed +30%, move speed +10%
+					Excess crit grants up to +15% speed
+					Every 5 hits calls a meteor
+					'''
+			}
+
+			Marksman: {
+				Name: Marksman
+				Summary: A sharpshooter specialized in ranged damage and mark detonations.
+				Bonus:
+					'''
+					Ranged crit +10%, crit damage +20%
+					Excess crit becomes crit damage, distant hits gain damage
+					5 marks detonate for 20% stored damage
+					'''
+			}
+
+			SwarmLord: {
+				Name: Swarm Lord
+				Summary: A summoner who strengthens minion count and area damage.
+				Bonus:
+					'''
+					Minion slots +2, summon damage -15%, move speed +10%
+					+2% damage per used slot, up to +24%
+					'''
+			}
+
+			Punisher: {
+				Name: Punisher
+				Summary: A summoner who marks targets to focus minion attacks.
+				Bonus:
+					'''
+					Summon damage +10%, whip damage +15%
+					Whip speed +20%, range +15%, marked target damage +15%
+					'''
+			}
+
+			Wraith: {
+				Name: Wraith
+				Summary: A rogue who spends mana to empower rogue attacks.
+				Bonus: Max life -30%, move speed +20%, projectile speed +15%, max mana +10%
+			}
+
+			Venomancer: {
+				Name: Venomancer
+				Summary: A rogue who stacks poison and detonates it at once.
+				Bonus:
+					'''
+					Direct rogue damage -20%, stealth regen +15%
+					Hits apply 20% damage as Toxin over 5s, up to 5 stacks
+					'''
+			}
+		}
+	}
+
+	BonusLabels: {
+		Current: Current bonuses
+		Life: +Life
+		Defense: +Defense
+		Mana: +Mana
+		Move: +Move
+
+		Damage: {
+			None: +Damage
+			Warrior: +Melee Dmg
+			Sorcerer: +Magic Dmg
+			Ranger: +Range Dmg
+			Summoner: +Summon Dmg
+			Rogue: +Rogue Dmg
+		}
+
+		Crit: {
+			None: +Crit
+			Warrior: +Melee Crit
+			Sorcerer: +Crit
+			Ranger: +Range Crit
+			Summoner: +Summon Crit
+			Rogue: +Rogue Crit
+		}
+
+		CritDamage: {
+			None: +Crit Dmg
+			Warrior: +Melee CDmg
+			Sorcerer: +Crit Dmg
+			Ranger: +Range CDmg
+			Summoner: +Summon CDmg
+			Rogue: +Rogue CDmg
+		}
+
+		AttackSpeed: {
+			None: +Atk Spd
+			Warrior: +Melee Spd
+			Sorcerer: +Atk Spd
+			Ranger: +Range Spd
+			Summoner: +Whip Spd
+			Rogue: +Rogue Spd
+		}
+	}
+}
+
+Skills: {
+	GuardianBase: {
+		DisplayName: Guardian Base Ability
+		Description: Max life +50%, defense +25%, damage dealt -25%
+	}
+
+	GuardianShield: {
+		DisplayName: Guardian Shield
+		Description: Gain a shield equal to 500% defense for 30s (45s cooldown). While shielded, take 20% less damage and gain defense-based life regen.
+	}
+
+	BerserkerBase: {
+		DisplayName: Berserker Base Ability
+		Description: Max life +25%, melee damage +15%, melee speed +15%, damage taken +20%. True melee hits build Blood Rage, granting up to +25% melee damage, +20% melee speed, and +50% movement speed. Close melee hits grant up to +15% damage and Blood Rage lifesteal.
+	}
+
+	BloodPact: {
+		DisplayName: Blood Pact
+		Description: Spend half of current life for 10s of melee damage, melee speed, and up to +5% lifesteal based on sacrificed life (30s cooldown)
+	}
+
+	ArchmageBase: {
+		DisplayName: Archmage Base Ability
+		Description: Max life -50% and max mana +20%. Gain +1% magic damage per 25 max mana and absorb damage with mana shield.
+	}
+
+	ManaShieldRecharge: {
+		DisplayName: Mana Shield Recharge
+		Description: Convert mana into mana shield at a 1:1 ratio (10s cooldown)
+	}
+
+	BloodStasis: {
+		DisplayName: Blood Stasis
+		Description: Become invulnerable and unable to act for 3s while life regeneration continues (60s cooldown)
+	}
+
+	BloodMageBase: {
+		DisplayName: Blood Mage Base Ability
+		Description: Max mana becomes max life. Magic damage -10% and damage taken +50%. Magic costs life, mana regeneration becomes life regeneration, and magic damage restores life over time.
+	}
+
+	ShootingStarBase: {
+		DisplayName: Shooting Star Base Ability
+		Description: Ranged damage -10%, ranged speed +30%, movement speed +10%. Excess ranged crit chance grants up to +15% ranged speed. Every 5 direct ranged hits calls down a meteor for 30% of the triggering hit.
+	}
+
+	StarDash: {
+		DisplayName: Star Dash
+		Description: Dash a short distance (10s cooldown). Direct ranged hits reduce its cooldown by 1s, with a 1s reduction delay.
+	}
+
+	MarksmanBase: {
+		DisplayName: Marksman Base Ability
+		Description: Ranged crit +10%, ranged crit damage +20%. Crit chance above 100% becomes crit damage. Distant ranged hits deal more damage. Direct ranged hits apply marks that detonate at 5 stacks for 20% stored damage.
+	}
+
+	Evade: {
+		DisplayName: Evade
+		Description: Dodge incoming hits for 2s. If a hit is dodged, gain +10% ranged damage for 5s (30s cooldown).
+	}
+
+	SwarmLordBase: {
+		DisplayName: Swarm Lord Base Ability
+		Description: Minion slots +2, summon damage -15%, movement speed +10%. Gain +2% summon damage per used minion slot, up to +24%.
+	}
+
+	HiveMind: {
+		DisplayName: Hive Mind
+		Description: For 8s, gain +20% summon damage and minion hits deal 20% splash damage (30s cooldown).
+	}
+
+	PunisherBase: {
+		DisplayName: Punisher Base Ability
+		Description: Summon damage +10%, whip damage +15%, whip speed +20%, and whip range +15%. Whip hits mark enemies for 6s; minions deal +15% damage to marked enemies.
+	}
+
+	Punishment: {
+		DisplayName: Punishment
+		Description: Order minions to execute the aimed or last marked enemy for 6s, gaining +20% damage and 15% crit chance against it (25s cooldown). Transfers to the nearest enemy on death.
+	}
+
+	WraithBase: {
+		DisplayName: Wraith Base Ability
+		Description: Max life -30%, movement speed +20%, rogue projectile speed +15%, and max mana +10%.
+	}
+
+	ManaInfusion: {
+		DisplayName: Mana Infusion
+		Description: For 15s, empower the next 5 rogue attacks. Each attack consumes 20% of current mana, gains damage based on mana spent, and heals for up to 10% of damage based on infusion strength (45s cooldown).
+	}
+
+	VenomancerBase: {
+		DisplayName: Venomancer Base Ability
+		Description: Direct rogue damage -20% and stealth regeneration +15%. Rogue hits apply Toxin, dealing 20% of damage over 5s, stacking up to 5 times. On death, half of remaining Toxin transfers to the nearest enemy.
+	}
+
+	VenomPulse: {
+		DisplayName: Venom Pulse
+		Description: Release an expanding pulse that consumes your Toxin on touched enemies and immediately deals 110% of its remaining damage (30s cooldown).
+	}
+}
